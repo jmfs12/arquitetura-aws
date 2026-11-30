@@ -1,10 +1,5 @@
 # AgendaFácil — Proposta de Arquitetura em Nuvem (AWS)
 
-> **Projeto AV2 – Cloud Solution Challenge**  
-> **Disciplina:** Arquitetura de Software e Computação em Nuvem  
-> **Tema Escolhido:** Sistema de Agendamentos  
-> **Data de Apresentação:** 07/12/2026
-
 ## Visão Geral
 
 O **AgendaFácil** é uma proposta de arquitetura em nuvem baseada nos serviços da **Amazon Web Services (AWS)** para uma plataforma web de agendamentos voltada a clínicas, salões de beleza, barbearias e prestadores de serviços.
@@ -30,7 +25,7 @@ Pequenos negócios que controlam agendas por WhatsApp, telefone ou planilhas enf
 
 ## Diagrama de Arquitetura AWS
 
-![Diagrama de Arquitetura AWS - AgendaFácil](docs/arquitetura-aws.png)
+![Diagrama de Arquitetura AWS - AgendaFácil](docs/diagrama.png)
 
 ### Fluxo de Comunicação (Ponta a Ponta)
 
@@ -90,23 +85,13 @@ Para pequenos e médios estabelecimentos atendidos pelo AgendaFácil, manter um 
 ```text
 agendafacil-aws-architecture/
 ├── docs/
-│   ├── arquitetura-aws.png                 # Diagrama de arquitetura AWS (horizontal)
-│   ├── arquitetura-aws.drawio              # Arquivo fonte editável do diagrama
-│   └── AgendaFacil_Arquitetura_AWS.pptx    # Apresentação final do projeto
-└── README.md                               # Documentação técnica do projeto
+│   ├── diagrama.png                                                # Diagrama de arquitetura AWS
+│   └── Arquitetura AWS - Sistema de Agendamentos AgendaFácil.pdf   # Apresentação final do projeto
+└── README.md                                                       # Documentação técnica do projeto
 ```
 
 ---
 
-## Gestão do Projeto e Equipe
+## Gestão do Projeto
 
 * **Quadro no Trello:** [Acessar Trello — Projeto AV2 AgendaFácil](https://trello.com/b/SEU-ID-AQUI/agendafacil-aws)
-
-| Integrante | Papel / Responsabilidade Principal |
-| :--- | :--- |
-| **João Miguel Francisco de Souza** | Arquitetura AWS, revisão técnica do diagrama e documentação |
-| **[Integrante 2]** | Definição do problema, escopo e solução proposta |
-| **[Integrante 3]** | Modelagem de rede (VPC, Route 53, ALB, Sub-redes) |
-| **[Integrante 4]** | Computação, armazenamento e banco de dados (EC2, S3, RDS) |
-| **[Integrante 5]** | Segurança, monitoramento e comparativo técnico (IAM, CloudWatch, SNS) |
-| **[Integrante 6]** | Gestão no Trello, apresentação `.pptx` e consolidação final |
