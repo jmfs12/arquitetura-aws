@@ -94,4 +94,4 @@ agendafacil-aws-architecture/
 
 ## Gestão do Projeto
 
-* **Quadro no Trello:** [Acessar Trello — Projeto AV2 AgendaFácil](https://trello.com/b/SEU-ID-AQUI/agendafacil-aws)
+* **Quadro no Trello:** [Acessar Trello — Projeto AV2 AgendaFácil](https://trello.com/invite/b/6b0e065a638afcc1fbb9814d/ATTI2320f11f4d8e58e41b7d92d070176fe1C5B4F653/agenda-facil-arquitetura-aws)
