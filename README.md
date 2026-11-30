@@ -85,9 +85,9 @@ Para pequenos e médios estabelecimentos atendidos pelo AgendaFácil, manter um 
 ```text
 agendafacil-aws-architecture/
 ├── docs/
-│   ├── diagrama.png                                                # Diagrama de arquitetura AWS
-│   └── Arquitetura AWS - Sistema de Agendamentos AgendaFácil.pdf   # Apresentação final do projeto
-└── README.md                                                       # Documentação técnica do projeto
+│   ├── diagrama.png                            # Diagrama de arquitetura AWS
+│   └── AgendaFácil - Arquitetura AWS.pptx      # Apresentação final do projeto
+└── README.md                                   # Documentação técnica do projeto
 ```
 
 ---
